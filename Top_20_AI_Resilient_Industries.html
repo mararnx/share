@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top 20 AI-Resilient Industries for M&A | Strategic Research</title>
+<meta name="description" content="Industries optimized by AI (15-30%) that cannot be disrupted. M&A target identification research, March 2026.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#F8FAFC;color:#1F2937;-webkit-font-smoothing:antialiased}
+.header{background:linear-gradient(135deg,#0B1D3A,#14325C);padding:32px 24px 24px;color:#fff}
+.header-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;border-radius:10px;background:#C9A84C;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:#fff;flex-shrink:0}
+.header h1{font-size:22px;font-weight:700;letter-spacing:-0.5px;margin:0}
+.header p{font-size:13px;color:#94A3B8;margin:2px 0 0}
+.stats{max-width:1100px;margin:-16px auto 0;padding:0 24px;display:flex;gap:12px;flex-wrap:wrap}
+.stat{flex:1 1 180px;background:#fff;border-radius:10px;padding:14px 16px;box-shadow:0 1px 3px rgba(0,0,0,.08);border:1px solid #E5E7EB}
+.stat-label{font-size:11px;color:#6B7280;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.stat-value{font-size:20px;font-weight:700;color:#0B1D3A;margin:2px 0}
+.stat-sub{font-size:11px;color:#9CA3AF}
+.controls{max-width:1100px;margin:16px auto;padding:0 24px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.controls-label{font-size:12px;color:#6B7280;font-weight:600}
+.btn{padding:5px 14px;border-radius:20px;font-size:12px;font-weight:600;cursor:pointer;border:1px solid #D1D5DB;background:#fff;color:#374151;transition:all .15s}
+.btn:hover{background:#F1F5F9}
+.btn.active{border:none;color:#fff}
+.spacer{flex:1}
+.main{max-width:1100px;margin:0 auto;padding:0 24px 40px;display:flex;gap:16px}
+.list{flex:1 1 420px;min-width:0}
+.card{background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:8px;cursor:pointer;border:1px solid #E5E7EB;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:all .2s}
+.card:hover{box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card.selected{border-width:2px;box-shadow:0 0 0 3px rgba(0,0,0,.05)}
+.card-top{display:flex;align-items:center;gap:12px}
+.rank-badge{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14px;flex-shrink:0}
+.card-info{flex:1;min-width:0}
+.card-name{font-size:14px;font-weight:700;color:#0B1D3A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-meta{display:flex;gap:6px;align-items:center;margin-top:3px;flex-wrap:wrap}
+.card-meta span{font-size:11px;color:#6B7280}
+.card-meta b{color:#0B1D3A}
+.sep{color:#D1D5DB}
+.card-score{text-align:right;flex-shrink:0}
+.card-score-num{font-size:20px;font-weight:800}
+.card-score-max{font-size:10px;color:#9CA3AF}
+.bar{width:100%;height:8px;background:#E5E7EB;border-radius:4px;overflow:hidden;margin-top:8px}
+.bar-fill{height:100%;border-radius:4px;transition:width .5s ease}
+.badge{display:inline-block;padding:2px 10px;border-radius:12px;font-size:11px;font-weight:600;margin-right:6px;margin-bottom:4px}
+.detail{flex:1 1 500px;min-width:0}
+.detail-panel{background:#fff;border-radius:12px;border:1px solid #E5E7EB;box-shadow:0 2px 8px rgba(0,0,0,.06);position:sticky;top:16px;overflow:hidden}
+.detail-header{padding:20px 20px 16px;color:#fff}
+.detail-header-top{display:flex;justify-content:space-between;align-items:flex-start}
+.detail-tier{font-size:12px;opacity:.8;font-weight:600}
+.detail-name{margin:4px 0 0;font-size:18px;font-weight:700}
+.detail-score-box{text-align:center;background:rgba(255,255,255,.2);border-radius:10px;padding:8px 14px}
+.detail-score-box .num{font-size:28px;font-weight:800}
+.detail-score-box .max{font-size:10px;opacity:.8}
+.detail-body{padding:16px 20px;max-height:calc(100vh - 200px);overflow-y:auto}
+.metrics-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:16px}
+.metric{background:#F8FAFC;border-radius:8px;padding:8px 10px;border:1px solid #E5E7EB}
+.metric-label{font-size:10px;color:#6B7280;font-weight:600;text-transform:uppercase}
+.metric-value{font-size:14px;font-weight:700;color:#0B1D3A;margin-top:2px}
+.section{margin-bottom:16px}
+.section h4{font-size:12px;font-weight:700;color:#0B1D3A;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.section p{font-size:13px;line-height:1.6;color:#374151}
+.ai-app{display:flex;gap:8px;margin-bottom:6px;font-size:13px;line-height:1.5;color:#374151}
+.ai-app-icon{font-weight:700;flex-shrink:0}
+.thesis-box{border-radius:8px;padding:14px;border-left:3px solid}
+.thesis-box h4{margin-top:0}
+.thesis-box p{margin:0}
+.empty-state{background:#fff;border-radius:12px;border:1px solid #E5E7EB;padding:40px;text-align:center;position:sticky;top:16px}
+.empty-state .arrow{font-size:48px;margin-bottom:12px}
+.empty-state h3{color:#0B1D3A;font-size:16px;margin-bottom:8px}
+.empty-state p{color:#6B7280;font-size:13px;line-height:1.6}
+@media(max-width:800px){
+  .main{flex-direction:column}
+  .detail{position:static}
+  .detail-panel{position:static}
+  .metrics-grid{grid-template-columns:1fr 1fr}
+  .stats{gap:8px}
+  .stat{flex:1 1 140px;padding:10px 12px}
+  .stat-value{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="logo">M</div>
+    <div>
+      <h1>Top 20 AI-Resilient Industries for M&A</h1>
+      <p>Industries optimized by AI (15-30%) that cannot be disrupted | Strategic Research, March 2026</p>
+    </div>
+  </div>
+</div>
+
+<div class="stats" id="stats"></div>
+<div class="controls" id="controls"></div>
+<div class="main">
+  <div class="list" id="list"></div>
+  <div class="detail" id="detail"></div>
+</div>
+
+<script>
+const industries=[{rank:1,name:"Specialty Trades (HVAC, Plumbing, Electrical)",score:96,tier:"Tier 1",aiOpt:"25-30%",disruptionResist:"Very High",maScore:"9.2/10",recurringRev:"High",fragmentation:"Very High",demoTailwinds:"Strong",market:"$350B+ globally (HVAC alone). Thousands of independent operators. PE roll-ups dominating the sector.",whyResilient:"Every service call involves unique site conditions, physical labor, licensed expertise, and customer trust. State licensing requirements create regulatory moats. AI cannot crawl under a house to fix a pipe or rewire a panel.",aiApps:["Predictive maintenance reducing emergency calls 25-30%","Route optimization cutting fuel 15-20%","Dynamic pricing from demand/weather patterns","Computer vision for remote pre-diagnostics","Automated scheduling reducing admin overhead 40%"],maThesis:"PE buy-and-build is proven. Acquire regional platform, deploy AI ops, then 5-10 tuck-ins annually. Multi-trade bundles with recurring maintenance contracts command premium multiples. Electrification & data center cooling create secular demand.",barriers:["Physical Presence","Licensed Expertise","Environmental Variability","Physical Infrastructure"],color:"#C9A84C"},{rank:2,name:"Veterinary Services",score:94,tier:"Tier 1",aiOpt:"20-28%",disruptionResist:"Very High",maScore:"9.0/10",recurringRev:"High",fragmentation:"Very High",demoTailwinds:"Very Strong",market:"$16B+ US. ~85% of clinics independent. 532 transactions in trailing 12 months (41% YoY increase). Invested capital spiked to $5.6B in Q2 2025.",whyResilient:"Licensed DVMs performing physical examinations, surgeries, and treatments. Pet owners demand human compassion. The human-animal-veterinarian bond is irreplaceable. State licensing boards maintain strict barriers.",aiApps:["AI diagnostic imaging improving accuracy 30-40%","Automated documentation reducing admin burden 50-60%","AI scheduling reducing no-shows by 25%","Predictive inventory management for pharmaceuticals","AI-assisted triage routing urgent cases faster"],maThesis:"20+ PE-backed platforms actively acquiring. ~85% still independent = long runway. Corporate consolidators focus on specialty/emergency; general practice wide open. 'Humanization of pets' megatrend drives increased spending per pet.",barriers:["Licensed Expertise","Human Trust","Physical Presence","Regulatory Barriers"],color:"#C9A84C"},{rank:3,name:"Waste Management & Environmental Services",score:92,tier:"Tier 1",aiOpt:"20-30%",disruptionResist:"Very High",maScore:"8.8/10",recurringRev:"Very High",fragmentation:"High",demoTailwinds:"Strong",market:"Multi-billion dollar sector. Strong regulatory tailwinds. PE actively pursuing roll-ups. ESG mandates expanding addressable market.",whyResilient:"Physical trucks, equipment, human operators in unpredictable environments. Hazardous waste handling demands certified human judgment. Municipal contracts and environmental regulations create deep moats.",aiApps:["Route optimization reducing fuel 15-20%, efficiency +25%","AI fill-level sensors (-30% unnecessary pickups)","Predictive vehicle maintenance reducing downtime 35-45%","Computer vision for waste sorting","Dynamic pricing for commercial contracts"],maThesis:"Mission-critical demand, recurring municipal/commercial contracts, regulatory complexity favors scale. ESG mandates provide secular growth. Roll-up economics are highly attractive.",barriers:["Physical Presence","Physical Infrastructure","Licensed Expertise","Regulatory Barriers","Environmental Variability"],color:"#C9A84C"},{rank:4,name:"Facility Management & Building Services",score:91,tier:"Tier 2",aiOpt:"20-35%",disruptionResist:"High",maScore:"8.7/10",recurringRev:"Very High",fragmentation:"High",demoTailwinds:"Moderate",market:"AI adoption in FM surpassing $12B by 2026 (33%+ annual growth). Strong consolidation across cleaning, maintenance, and security.",whyResilient:"Physical human presence required for maintenance, repairs, cleaning, security patrols, and emergency response. Actual execution requires workers in unpredictable physical environments.",aiApps:["IoT + AI predictive maintenance cutting downtime 45%","AI energy management reducing costs 20-35%","Smart crew scheduling based on occupancy","Automated work order and vendor coordination","Computer vision for condition assessments"],maThesis:"AI adoption growing 33%+ annually creates technology arbitrage opportunity. Multi-service model (cleaning + maintenance + security) increases stickiness and average contract values.",barriers:["Physical Presence","Environmental Variability","Physical Infrastructure"],color:"#2E6DB4"},{rank:5,name:"Water Treatment & Specialty Chemicals",score:89,tier:"Tier 2",aiOpt:"20-28%",disruptionResist:"Very High",maScore:"8.5/10",recurringRev:"Very High",fragmentation:"Moderate",demoTailwinds:"Strong",market:"Proven PE playbook: Solenis + 7 add-ons incl. $4.6B Diversey deal. TJC's $2B USALCO acquisition confirms appetite.",whyResilient:"Licensed operators, physical chemical handling, on-site equipment maintenance. EPA/state regulatory compliance mandates human oversight. Specialty formulation + site-specific chemistry = multiple disruption barriers.",aiApps:["AI smart dosing with automated chemical injection","Predictive equipment maintenance cycles","Real-time water quality monitoring","Adaptive treatment protocols","Supply chain optimization for procurement"],maThesis:"Recurring chemical supply + technical service contracts = predictable cash flows. AI optimizes chemical usage (reducing waste 15-20%) while improving outcomes.",barriers:["Licensed Expertise","Physical Presence","Physical Infrastructure","Regulatory Barriers"],color:"#2E6DB4"},{rank:6,name:"Pest Control Services",score:88,tier:"Tier 2",aiOpt:"18-25%",disruptionResist:"Very High",maScore:"8.6/10",recurringRev:"Very High",fragmentation:"High",demoTailwinds:"Moderate",market:"Highly fragmented below Rentokil/Terminix tier. Strong PE interest in regional platforms. Monthly/quarterly contracts drive predictable revenue.",whyResilient:"Licensed technicians physically entering properties, identifying pests, assessing conditions, applying treatments. Each site is unique. Pesticide application requires human-held licenses.",aiApps:["IoT-enabled traps with AI monitoring","Route optimization reducing drive time 15-20%","Predictive pest models (weather/season)","Automated scheduling and communication","Computer vision pest identification via mobile"],maThesis:"Rentokil/Terminix proved value of scale. Thousands of independents remain below top tier. Climate change drives increased pest pressure.",barriers:["Physical Presence","Licensed Expertise","Environmental Variability","Human Trust"],color:"#2E6DB4"},{rank:7,name:"Funeral & Deathcare Services",score:87,tier:"Tier 2",aiOpt:"15-22%",disruptionResist:"Very High",maScore:"8.4/10",recurringRev:"Moderate",fragmentation:"Very High",demoTailwinds:"Very Strong",market:"$23B US (~19,000 homes), $147B global. 80%+ privately owned. M&A at two-decade high. 34% of owners plan retirement in 5 years.",whyResilient:"Most fundamentally human-centric service industry. Families in grief require compassionate in-person guidance. Physical services require licensed professionals. Cultural and emotional dimensions make this permanently AI-proof.",aiApps:["Admin automation (documents, filings, scheduling)","Digital marketing for pre-need sales","AI receptionist for after-hours communication","Predictive demand modeling","Inventory and supply chain optimization"],maThesis:"Enormous seller supply (aging owners, no successors). Baby boomer wave ensures decades of increasing demand. AI improves back-office margins 15-22%.",barriers:["Human Trust","Physical Presence","Licensed Expertise","Regulatory Barriers"],color:"#2E6DB4"},{rank:8,name:"Landscaping & Grounds Maintenance",score:85,tier:"Tier 2",aiOpt:"18-25%",disruptionResist:"High",maScore:"8.3/10",recurringRev:"High",fragmentation:"Very High",demoTailwinds:"Moderate",market:"108+ transactions in trailing 12 months (78 involving PE). Strong recurring revenue from annual maintenance contracts.",whyResilient:"Inherently physical - mowing, planting, pruning, hardscaping, snow removal require human crews on unique properties. Commercial landscaping involves complex terrain and design aesthetics.",aiApps:["Route optimization for dispatch (-15-20% fuel)","Predictive scheduling from weather/growth","Automated contract renewal and upselling","Drone assessment with AI proposal generation","Demand forecasting to right-size crews"],maThesis:"Buy-and-build focuses on density - multiple operators per region to maximize route efficiency and equipment utilization.",barriers:["Physical Presence","Environmental Variability","Physical Infrastructure"],color:"#2E6DB4"},{rank:9,name:"Home Health & Senior Care Services",score:84,tier:"Tier 2",aiOpt:"20-30%",disruptionResist:"High",maScore:"8.1/10",recurringRev:"High",fragmentation:"High",demoTailwinds:"Very Strong",market:"1,029 PE-backed healthcare deals in 2025 (39 in home health/hospice). Enhabit went private at $1.1B.",whyResilient:"Human caregivers physically present in patients' homes providing medical care, personal assistance, emotional support. Nursing licenses and certifications create deep moats.",aiApps:["Workforce scheduling optimizing matching (-20-25% overtime)","Remote monitoring with AI anomaly detection","Automated documentation reducing admin 40%","Predictive patient deterioration analytics","Revenue cycle management improving collection 15-20%"],maThesis:"PwC identifies AI as core M&A value driver. Aging boomers ensure decades of demand. Labor-intensive nature keeps AI in optimization-only role.",barriers:["Physical Presence","Human Trust","Licensed Expertise","Regulatory Barriers"],color:"#2E6DB4"},{rank:10,name:"Dental Service Organizations (DSOs)",score:83,tier:"Tier 2",aiOpt:"20-28%",disruptionResist:"High",maScore:"8.0/10",recurringRev:"Moderate",fragmentation:"High",demoTailwinds:"Moderate",market:"One of the most active M&A categories in healthcare. Majority of practices still independent. AI dental market expanding (Overjet, Pearl, VideaAI).",whyResilient:"Licensed practitioners physically performing procedures. Patients require in-person care and human trust for invasive procedures. State dental licensing boards maintain strict barriers.",aiApps:["AI diagnostic imaging automating X-ray analysis","Automated insurance verification and RCM","Scheduling optimization reducing gaps 20-30%","Predictive patient recall analytics","Automated documentation (-40-50% admin time)"],maThesis:"DSO model proven: acquire, centralize ops, deploy tech. AI dramatically enhances the value proposition. Fragmented market provides long runway.",barriers:["Physical Presence","Licensed Expertise","Human Trust","Regulatory Barriers"],color:"#2E6DB4"},{rank:11,name:"Collision Repair & Auto Body",score:81,tier:"Tier 3",aiOpt:"18-25%",disruptionResist:"High",maScore:"8.2/10",recurringRev:"Moderate",fragmentation:"High",demoTailwinds:"Moderate",market:"14 PE-backed consolidators actively acquiring. 130+ PE firms have expressed interest. At least 3 new PE entrants expected in 2026.",whyResilient:"Physical repair of damaged vehicles requires skilled technicians. Each collision is unique - different damage patterns, models, paint matching. OEM certifications and insurance relationships create moats.",aiApps:["AI damage estimation from photos (-20% cycle time)","Parts procurement optimization","Automated insurance claim processing","Workflow scheduling maximizing bay utilization","Computer vision quality control inspection"],maThesis:"Wave two of PE consolidation underway with 14+ platforms and 130+ PE firms. DRP insurance relationships reward scale. ADAS calibration complexity favors sophisticated operators.",barriers:["Physical Presence","Environmental Variability","Licensed Expertise"],color:"#4A9167"},{rank:12,name:"Elevator & Vertical Transportation",score:80,tier:"Tier 3",aiOpt:"20-28%",disruptionResist:"Very High",maScore:"7.8/10",recurringRev:"Very High",fragmentation:"Moderate",demoTailwinds:"Strong",market:"ISP owners nearing retirement increasingly open to selling. Dominated by Big 4 OEMs but independent segment growing and ripe for roll-up.",whyResilient:"Specialized licensed technicians working in confined, high-risk environments. Strict safety codes mandate human expertise. Each building's elevator system is unique. Lives depend on the work.",aiApps:["IoT predictive maintenance reducing breakdowns 30-40%","AI-optimized technician routing and dispatch","Remote diagnostics reducing truck rolls 20%","Automated compliance tracking","Parts inventory optimization"],maThesis:"Monthly maintenance contracts provide extremely predictable recurring revenue. ISP retirement wave creates acquisition supply. Regional platforms can compete with Big 4 on service quality.",barriers:["Licensed Expertise","Physical Presence","Regulatory Barriers","Physical Infrastructure"],color:"#4A9167"},{rank:13,name:"Fire Protection & Life Safety",score:79,tier:"Tier 3",aiOpt:"18-25%",disruptionResist:"Very High",maScore:"8.0/10",recurringRev:"Very High",fragmentation:"High",demoTailwinds:"Strong",market:"Pye-Barker Fire & Safety completed 200+ acquisitions. APi Group, Cintas, and PE platforms actively consolidating.",whyResilient:"Sprinkler installation, alarm maintenance, and extinguisher servicing require licensed technicians on-site. Life-safety regulations mandate recurring inspections. Code compliance requires human inspectors.",aiApps:["AI inspection scheduling and route optimization","Predictive maintenance for suppression systems","Automated compliance documentation","IoT fire systems with AI anomaly detection","Customer lifecycle management"],maThesis:"Pye-Barker's 200+ acquisitions prove the model. Mandatory annual inspections = guaranteed recurring revenue. Multi-service approach increases contract value.",barriers:["Licensed Expertise","Physical Presence","Regulatory Barriers","Physical Infrastructure"],color:"#4A9167"},{rank:14,name:"Roofing & Exterior Services",score:78,tier:"Tier 3",aiOpt:"18-25%",disruptionResist:"High",maScore:"8.1/10",recurringRev:"Moderate",fragmentation:"Very High",demoTailwinds:"Strong",market:"7 of Top 10 roofing companies are PE-backed. Infinity Home Services, Stronghouse Solutions, Omnia Exterior Solutions leading consolidation.",whyResilient:"Physical rooftop work in dangerous, unstructured environments. Each roof is unique. Licensed contractors required. Weather dependency and safety requirements demand experienced human crews.",aiApps:["Drone + AI roof inspection and damage assessment","AI-powered estimating from aerial imagery","Weather-based crew scheduling optimization","Material waste reduction through AI optimization","Automated lead qualification"],maThesis:"7 of top 10 are PE-backed, proving the model. Extreme fragmentation below top tier. Climate change increases severe weather frequency and demand.",barriers:["Physical Presence","Environmental Variability","Licensed Expertise","Physical Infrastructure"],color:"#4A9167"},{rank:15,name:"Pool Service & Maintenance",score:77,tier:"Tier 3",aiOpt:"18-22%",disruptionResist:"High",maScore:"7.9/10",recurringRev:"Very High",fragmentation:"Very High",demoTailwinds:"Moderate",market:"SPS PoolCare completed 191st acquisition (Jan 2026), serving 42,000+ weekly customers across 19 markets. On track for 2M+ weekly services in 2026.",whyResilient:"Pool maintenance requires physical presence - testing water chemistry, cleaning, equipment repair. Each pool is unique. Licensed for certain repairs. Homeowner trust for property access is essential.",aiApps:["AI water chemistry optimization (-15-20% chemical waste)","Route optimization for weekly service routes","IoT pool sensors with AI remote monitoring","Automated customer communication and upselling","Predictive equipment failure detection"],maThesis:"SPS PoolCare's 191 acquisitions prove massive roll-up potential. Weekly recurring model = highly predictable revenue. Sunbelt population growth expands pool density.",barriers:["Physical Presence","Environmental Variability","Human Trust"],color:"#4A9167"},{rank:16,name:"Commercial Laundry & Linen Services",score:76,tier:"Tier 3",aiOpt:"18-25%",disruptionResist:"High",maScore:"7.5/10",recurringRev:"Very High",fragmentation:"Moderate",demoTailwinds:"Moderate",market:"Essential service for healthcare, hospitality, and food service. Route-based delivery model with high switching costs.",whyResilient:"Physical processing of textiles cannot be done remotely. Industrial equipment requires on-site operation and maintenance. Route-based pickup/delivery demands human drivers. Healthcare linen has strict hygiene compliance.",aiApps:["Route optimization reducing fuel 15-20%","AI inventory and linen lifecycle tracking","Predictive maintenance for industrial equipment","Water and energy optimization (-20-25% utilities)","Demand forecasting for clients"],maThesis:"Contracted recurring revenue from healthcare and hospitality. Essential service with high switching costs. Route density economics reward consolidation.",barriers:["Physical Presence","Physical Infrastructure","Regulatory Barriers"],color:"#4A9167"},{rank:17,name:"Testing, Inspection & Calibration",score:75,tier:"Tier 3",aiOpt:"20-28%",disruptionResist:"High",maScore:"7.6/10",recurringRev:"Very High",fragmentation:"Moderate",demoTailwinds:"Strong",market:"Bureau Veritas, SGS, Intertek lead globally. Middle market highly fragmented. Regulatory mandates ensure baseline demand.",whyResilient:"Physical inspection and calibration requires trained technicians on-site. Accreditation requirements (ISO 17025) mandate human expertise. Legal liability attaches to human inspectors. Each site is unique.",aiApps:["AI-assisted inspection data analysis","Automated report generation (-40-50% admin)","Predictive scheduling from equipment usage","IoT continuous monitoring between inspections","AI-powered non-destructive testing analysis"],maThesis:"Regulatory mandates guarantee recurring demand. Accreditation barriers protect incumbents. Increasing regulatory complexity expands the market.",barriers:["Licensed Expertise","Physical Presence","Regulatory Barriers","Environmental Variability"],color:"#4A9167"},{rank:18,name:"Equipment Rental & Industrial Services",score:74,tier:"Tier 3",aiOpt:"20-28%",disruptionResist:"High",maScore:"7.4/10",recurringRev:"High",fragmentation:"Moderate",demoTailwinds:"Strong",market:"United Rentals, Sunbelt lead at top. Regional and specialty companies provide roll-up opportunities. Infrastructure spending (IIJA, CHIPS Act) driving demand.",whyResilient:"Physical assets must be delivered, maintained, and serviced on-site. Equipment breakdowns require human technicians. Customer relationships and local market knowledge are critical.",aiApps:["Fleet utilization optimization (+15-20% asset ROI)","Predictive maintenance reducing downtime 30-40%","Dynamic pricing based on demand/availability","Delivery/pickup route optimization","Demand forecasting for fleet procurement"],maThesis:"Infrastructure spending creates multi-year demand tailwind. AI-driven fleet management creates significant competitive advantage.",barriers:["Physical Presence","Physical Infrastructure","Environmental Variability"],color:"#4A9167"},{rank:19,name:"Physical Therapy & Rehabilitation",score:73,tier:"Tier 3",aiOpt:"18-25%",disruptionResist:"High",maScore:"7.5/10",recurringRev:"Moderate",fragmentation:"High",demoTailwinds:"Very Strong",market:"PT Solutions acquired OrthoCarolina's PT division. XRHealth using AI + XR for advanced patient care. Active PE consolidation of independent clinics.",whyResilient:"Licensed physical therapists must physically manipulate patients, guide exercises, and assess movement. Hands-on treatment is the core service. State licensing and insurance credentialing create barriers.",aiApps:["AI patient outcome tracking and treatment optimization","Automated scheduling and insurance verification","AI exercise prescription adapted to progress","Remote monitoring via wearables between visits","Revenue cycle management optimization"],maThesis:"Aging population + sports medicine demand ensure growth. Independent clinics are the majority. PT Solutions model (acquire, centralize, deploy tech) is proven.",barriers:["Licensed Expertise","Physical Presence","Human Trust","Regulatory Barriers"],color:"#4A9167"},{rank:20,name:"Septic & Drain Services",score:72,tier:"Tier 3",aiOpt:"15-22%",disruptionResist:"Very High",maScore:"7.2/10",recurringRev:"High",fragmentation:"Very High",demoTailwinds:"Moderate",market:"Extremely fragmented market of local operators. Essential service with high barriers to entry (specialized equipment, permits, environmental compliance).",whyResilient:"Pumping septic tanks, clearing drain blockages, and inspecting sewer lines requires specialized trucks, equipment, and human operators in extremely variable conditions. Environmental regulations mandate proper waste handling.",aiApps:["Route optimization for service truck dispatch","AI camera inspection analysis of pipe conditions","Predictive pump-out scheduling from usage patterns","Automated customer reminders for maintenance","Fleet maintenance optimization"],maThesis:"Extremely fragmented with mostly owner-operators. Essential service that cannot be deferred. Specialized equipment creates entry barriers. Simple AI tools deliver immediate ROI.",barriers:["Physical Presence","Physical Infrastructure","Environmental Variability","Regulatory Barriers","Licensed Expertise"],color:"#4A9167"}];
+
+const tierColors={"Tier 1":"#C9A84C","Tier 2":"#2E6DB4","Tier 3":"#4A9167"};
+const tierLabels={"Tier 1":"Immediate Action","Tier 2":"Near-Term Opportunity","Tier 3":"Strategic Watch"};
+let selected=null, filterTier="All", sortBy="rank";
+
+function badge(text,color){return `<span class="badge" style="background:${color}22;color:${color};border:1px solid ${color}44">${text}</span>`}
+
+function renderStats(){
+  document.getElementById("stats").innerHTML=[
+    {l:"Avg AI Optimization",v:"20-28%",s:"EBITDA improvement"},
+    {l:"Disruption Resistance",v:"High-Very High",s:"across all 20"},
+    {l:"Industries Analyzed",v:"50+",s:"sectors screened"},
+    {l:"M&A Deal Flow",v:"Active",s:"PE consolidation ongoing"}
+  ].map(s=>`<div class="stat"><div class="stat-label">${s.l}</div><div class="stat-value">${s.v}</div><div class="stat-sub">${s.s}</div></div>`).join("");
+}
+
+function renderControls(){
+  const fbtns=["All","Tier 1","Tier 2","Tier 3"].map(t=>{
+    const active=filterTier===t;
+    const bg=active?(t==="All"?"#0B1D3A":tierColors[t]||"#0B1D3A"):"";
+    return `<button class="btn${active?" active":""}" style="${active?`background:${bg};border:none`:""}" onclick="setFilter('${t}')">${t==="All"?"All (20)":`${t}: ${tierLabels[t]}`}</button>`;
+  }).join("");
+  const sbtns=[["rank","Rank"],["score","Score"],["aiOpt","AI Potential"]].map(([k,l])=>{
+    const active=sortBy===k;
+    return `<button class="btn${active?" active":""}" style="${active?"background:#0B1D3A;border:none":""}" onclick="setSort('${k}')">${l}</button>`;
+  }).join("");
+  document.getElementById("controls").innerHTML=`<span class="controls-label">FILTER:</span>${fbtns}<div class="spacer"></div><span class="controls-label">SORT:</span>${sbtns}`;
+}
+
+function getFiltered(){
+  let f=industries.filter(i=>filterTier==="All"||i.tier===filterTier);
+  f.sort((a,b)=>{if(sortBy==="rank")return a.rank-b.rank;if(sortBy==="score")return b.score-a.score;if(sortBy==="aiOpt")return parseInt(b.aiOpt)-parseInt(a.aiOpt);return a.rank-b.rank});
+  return f;
+}
+
+function renderList(){
+  const f=getFiltered();
+  document.getElementById("list").innerHTML=f.map(i=>{
+    const sel=selected===i.rank;
+    const resist_color=i.disruptionResist==="Very High"?"#059669":"#2E6DB4";
+    return `<div class="card${sel?" selected":""}" style="${sel?`border-color:${i.color};box-shadow:0 0 0 3px ${i.color}22`:""}" onclick="selectIndustry(${i.rank})">
+      <div class="card-top">
+        <div class="rank-badge" style="background:${i.color}">#${i.rank}</div>
+        <div class="card-info">
+          <div class="card-name">${i.name}</div>
+          <div class="card-meta">
+            <span>AI: <b>${i.aiOpt}</b></span><span class="sep">|</span>
+            <span>Disruption: <b style="color:${resist_color}">${i.disruptionResist}</b></span><span class="sep">|</span>
+            ${badge(i.tier,tierColors[i.tier])}
+          </div>
+        </div>
+        <div class="card-score"><div class="card-score-num" style="color:${i.color}">${i.score}</div><div class="card-score-max">/100</div></div>
+      </div>
+      <div class="bar"><div class="bar-fill" style="width:${i.score}%;background:${i.color}"></div></div>
+    </div>`;
+  }).join("");
+}
+
+function renderDetail(){
+  const d=selected?industries.find(i=>i.rank===selected):null;
+  if(!d){
+    document.getElementById("detail").innerHTML=`<div class="empty-state"><div class="arrow">&#8592;</div><h3>Select an Industry</h3><p>Click on any industry from the list to view detailed analysis including market overview, AI optimization applications, disruption barriers, and M&A thesis.</p></div>`;
+    return;
+  }
+  const metrics=[{l:"AI Optimization",v:d.aiOpt},{l:"Disruption Resist.",v:d.disruptionResist},{l:"M&A Score",v:d.maScore},{l:"Recurring Revenue",v:d.recurringRev},{l:"Fragmentation",v:d.fragmentation},{l:"Demo. Tailwinds",v:d.demoTailwinds}];
+  document.getElementById("detail").innerHTML=`<div class="detail-panel">
+    <div class="detail-header" style="background:linear-gradient(135deg,${d.color},${d.color}CC)">
+      <div class="detail-header-top">
+        <div><div class="detail-tier">#${d.rank} / ${d.tier}: ${tierLabels[d.tier]}</div><h2 class="detail-name">${d.name}</h2></div>
+        <div class="detail-score-box"><div class="num">${d.score}</div><div class="max">/100</div></div>
+      </div>
+    </div>
+    <div class="detail-body">
+      <div class="metrics-grid">${metrics.map(m=>`<div class="metric"><div class="metric-label">${m.l}</div><div class="metric-value">${m.v}</div></div>`).join("")}</div>
+      <div class="section"><h4>Market Overview</h4><p>${d.market}</p></div>
+      <div class="section"><h4>Why AI Cannot Disrupt</h4><p>${d.whyResilient}</p></div>
+      <div class="section"><h4>Disruption Barriers</h4><div>${d.barriers.map(b=>badge(b,d.color)).join("")}</div></div>
+      <div class="section"><h4>AI Optimization Applications</h4>${d.aiApps.map(a=>`<div class="ai-app"><span class="ai-app-icon" style="color:${d.color}">+</span><span>${a}</span></div>`).join("")}</div>
+      <div class="thesis-box" style="background:#F0F7FF;border-color:${d.color}"><h4 style="font-size:12px;font-weight:700;color:#0B1D3A;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px">M&A Thesis</h4><p style="font-size:13px;line-height:1.6;color:#374151">${d.maThesis}</p></div>
+    </div>
+  </div>`;
+}
+
+function selectIndustry(r){selected=selected===r?null:r;renderList();renderDetail()}
+function setFilter(t){filterTier=t;selected=null;renderControls();renderList();renderDetail()}
+function setSort(s){sortBy=s;renderControls();renderList()}
+
+renderStats();renderControls();renderList();renderDetail();
+</script>
+</body>
+</html>
